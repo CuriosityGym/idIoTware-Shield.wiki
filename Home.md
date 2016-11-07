@@ -22,6 +22,8 @@ The following images show which component is included on the Shield and its loca
 ## Projects
 Projects for the idIoTware Shield are listed here, sorted by Platforms
 
+![Hackster Logo](https://github.com/CuriosityGym/idIoTware-Shield/blob/master/images/logos/hackster.png)
+
 [Hackster.io](http://www.hackster.io/idiotware)
 ## Video Tutorials
 
