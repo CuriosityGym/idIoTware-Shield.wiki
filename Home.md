@@ -20,6 +20,14 @@ The following images show which component is included on the Shield and its loca
 ![idIoTware Shield Component Placement 2](https://github.com/CuriosityGym/idIoTware-Shield/blob/master/images/2-White.png)
 
 ## Projects
-## Video Tutorials
-## Purchase
+Projects for the idIoTware Shield are listed here, sorted by Platforms
 
+[Hackster.io](www.hackster.io/idiotware)
+## Video Tutorials
+
+Videos can be watched here
+
+[idIoTware Youtube Channel](https://www.youtube.com/channel/UCH7rGqcVNP_XJ1E0RxxVsZg)
+
+## Pre-Order
+You can register interest by signing up [here](http://www.idiotware.io) 
