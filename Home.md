@@ -22,7 +22,7 @@ The following images show which component is included on the Shield and its loca
 ## Projects
 Projects for the idIoTware Shield are listed here, sorted by Platforms
 
-[Hackster.io](www.hackster.io/idiotware)
+[Hackster.io](http://www.hackster.io/idiotware)
 ## Video Tutorials
 
 Videos can be watched here
