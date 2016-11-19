@@ -1,5 +1,3 @@
-#Welcome to the idIoTware Shield Wiki!
-
 ## Introduction
 The idIoTware Shield is a learning platform that offers both novices and advanced Arduino users, the opportunity to bring hundreds of projects alive quickly.
 
