@@ -9,7 +9,7 @@ It is the “first of its kind” Arduino shield that offers this large variety 
 
 ## Hardware and Schematics
 You can download a PDF of the schematics from here
-[idIoTWare Schematics](https://github.com/CuriosityGym/idIoTware-Shield/blob/master/hardware/idIoTware%20Schematics.pdf)
+[Idiotware Schematics](https://github.com/CuriosityGym/idIoTware-Shield/blob/master/hardware/idIoTware%20Schematics.pdf)
 
 The following images show which component is included on the Shield and its location 
 
