@@ -1,1 +1,1 @@
-###Register Now!
+###[Register Now!](http://www.idiotware.io)
