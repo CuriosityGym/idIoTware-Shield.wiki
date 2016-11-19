@@ -1,1 +1,0 @@
-Get a 50% discount now. Get you invite [here](http://www.idiotware.io)
